@@ -37,8 +37,7 @@ Hi! If you're reading this in raw form: this is my GitHub profile README ✨
 
 ## 🚀 Some side projects
 
-- **🌍 OSM polygons -> Wikidata geolocated text** : linking OpenStreetMap polygons with geolocated text from Wikipedia and Wikivoyage articles  
-  → https://github.com/NoeFlandre/osm-polygon-wikidata-only
+
 - **🧠 GPT-2 From Scratch** : coding a GPT-2 like model from scratch and training it (following Karpathy's tutorial)  
   → https://github.com/NoeFlandre/GPT2-From-Scratch
 - **🧠 Transformer From Scratch** : coding a transformer from scratch, following Umar Jamil tutorial  
