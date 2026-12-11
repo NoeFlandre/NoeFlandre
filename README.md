@@ -54,32 +54,6 @@ Hi! If you're reading this in raw form: this is my GitHub profile README ✨
 
 
 
-## 🧰 Toolbox
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-000?style=flat-square&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-000?style=flat-square&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/HuggingFace-000?style=flat-square&logo=huggingface&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-000?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-000?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-000?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GCP-000?style=flat-square&logo=googlecloud&logoColor=white" />
-  <img src="https://img.shields.io/badge/Streamlit-000?style=flat-square&logo=streamlit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gradio-000?style=flat-square&logo=gradio&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-000?style=flat-square&logo=postgresql&logoColor=white" />
-</p>
-
-## 📈 Stats (couldn't resist for some neat plots)
-
-
-<div align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=NoeFlandre&theme=github-compact&hide_border=true&area=true&radius=16&height=300&custom_title=Activity%20Graph&v=2"
-    alt="Activity Graph"
-  />
-</div>
-
-
-
 ---
 
 
