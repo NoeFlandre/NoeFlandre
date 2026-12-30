@@ -23,42 +23,26 @@ Hi! If you're reading this in raw form: this is my GitHub profile README ✨
 
 ---
 
-## 🧪 What I’m into
-- **Data**: harvesting → filtering → labeling → training (and pushing it on HF 🤗).
-- **Multimodal**: VLM fine-tuning, evaluation, benchmarks....
-- **Maximizing my learning curve**: One chaï and one video of king Karpathy and I got my weekend covered.
-
-## 📚 Publications
+## Publications
 - *Composing Verifiable Conceptual Models via Building Blocks: Towards Design-Time Verification of Agentic AI Workflows* : https://arxiv.org/abs/2606.21565
 - *Distilling the Complexity of Agent-Based Simulations into Textual Explanations via Large Language Models* : https://www.mdpi.com/2504-2289/10/4/121
 - *Promoting empathy in decision-making by turning agent-based models into stories using large-language models* (Journal of Simulation, 2025)  : https://www.researchgate.net/publication/395240074_Promoting_empathy_in_decision-making_by_turning_agent-based_models_into_stories_using_large-language_models
 - *Can Large Language Models Learn Conceptual Modeling by Looking at Slide Decks and Pass Graduate Examinations? An Empirical Study* (EmpER @ ER, 2024) : https://link.springer.com/chapter/10.1007/978-3-031-75599-6_15
 
-## 🚀 Some side projects
+## Some side projects
+- **[PAMPA](https://github.com/NoeFlandre/PAMPA)**: geolocated multilingual text and photos describing the Earth's surface. Datasets and explorers on Hugging Face.
+- **[GPT-2 curriculum learning](https://github.com/NoeFlandre/gpt2-fineweb-edu-curriculum-learning)**: does document order matter? 4 orders × 6 seeds, 900M tokens each.
+- **[GPT-2 From Scratch](https://github.com/NoeFlandre/GPT2-From-Scratch)**: GPT-2-like model coded and trained from scratch, following Karpathy's tutorial.
+- **[Transformer From Scratch](https://github.com/NoeFlandre/transformer-from-scratch)**: transformer coded from scratch, following Umar Jamil's tutorial.
+- **[nanoclip](https://github.com/NoeFlandre/nanoclip)**: CLIP from scratch, with training experiments.
+- **[JailBreak-DeepSeek](https://github.com/NoeFlandre/JailBreak-DeepSeek)**: jailbreaking and red teaming of DeepSeek models. Built while studying at IIT Bombay.
 
-
-- **🧠 GPT-2 From Scratch** : coding a GPT-2 like model from scratch and training it (following Karpathy's tutorial)  
-  → https://github.com/NoeFlandre/GPT2-From-Scratch
-- **🧠 Transformer From Scratch** : coding a transformer from scratch, following Umar Jamil tutorial  
-  → https://github.com/NoeFlandre/transformer-from-scratch
-- **🖼️ nanoclip** : CLIP from scratch + training experiments  
-  → https://github.com/NoeFlandre/nanoclip
-- **🧨 JailBreak-DeepSeek** : jailbreak / red teaming of DeepSeek models. This was a project I worked on while studying at IIT Bombay.  
-  → https://github.com/NoeFlandre/JailBreak-DeepSeek
-
-## ✍️ Blog Posts
+## Blog Posts
 - **How to describe a place on Earth using text? Part 1: wikidata** : https://noeflandre.com/posts/describe-place-on-earth-part1-wikidata
 - **An AI survival guide** : https://noeflandre.com/posts/survival_guide_in_ai
 - **What Is Design of Experiments? Learning It Through a Better Cup of Chai** : https://noeflandre.com/posts/design-of-experiments
 
-
-
----
-
-
-## 🤝 Let’s collaborate
-If you’re building **LLMs, data pipelines**, **VLM fine-tuning**, or anything that smells like **“AI research”**, I’m in.
-
+## Links
 - WEBSITE : https://noeflandre.com
 - HUGGING FACE : https://huggingface.co/NoeFlandre
 - GITHUB : https://github.com/NoeFlandre
